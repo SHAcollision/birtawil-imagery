@@ -1,0 +1,11 @@
+{
+  "id": "sentinel_demo_2025_02_02",
+  "datetime": "2025-02-02T12:00:00Z",
+  "platform": "sentinel-2",
+  "cloud_cover": 5.5,
+  "collection": "sentinel-demo",
+  "assets": [
+    "visual",
+    "thumbnail"
+  ]
+}
