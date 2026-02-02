@@ -1,0 +1,7 @@
+{
+  "id": "skysat_demo_2025_02_01",
+  "acquired": "2025-02-01T10:15:00Z",
+  "cloud_cover": 0.08,
+  "item_type": "SkySatScene",
+  "thumbnail": "demo"
+}
