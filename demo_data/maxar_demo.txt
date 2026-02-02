@@ -1,1 +1,1 @@
-Maxar demo placeholder file.
+https://raw.githubusercontent.com/OSGeo/gdal/master/autotest/gdrivers/data/jpeg/arcgis_geodataxform_gcp.jpg

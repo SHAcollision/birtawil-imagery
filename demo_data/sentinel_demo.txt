@@ -1,0 +1,1 @@
+https://raw.githubusercontent.com/OSGeo/gdal/master/autotest/gdrivers/data/jpeg/12bit_rose_extract.jpg

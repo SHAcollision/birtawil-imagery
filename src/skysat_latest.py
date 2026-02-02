@@ -339,6 +339,11 @@ def download_asset(source: str, output_path: str) -> None:
     source_path = Path(source)
     if not source_path.exists():
         raise FileNotFoundError(f"Demo asset not found: {source}")
+    if source_path.suffix == ".txt":
+        demo_url = source_path.read_text(encoding="utf-8").strip()
+        if demo_url.startswith(("http://", "https://")):
+            download_asset(demo_url, output_path)
+            return
     output_path_obj = Path(output_path)
     output_path_obj.write_bytes(source_path.read_bytes())
 
