@@ -1,0 +1,11 @@
+{
+  "id": "maxar_demo_2025_02_03",
+  "datetime": "2025-02-03T08:30:00Z",
+  "gsd": 0.3,
+  "cloud_cover": 12.0,
+  "collection": "maxar-demo",
+  "assets": [
+    "visual",
+    "thumbnail"
+  ]
+}
